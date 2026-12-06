@@ -1,0 +1,20 @@
+{
+  "name": "fastapi_sqlalchemy_monitor",
+  "package": "fastapi-sqlalchemy-monitor",
+  "version": "1.0.0",
+  "title": "مكتبة fastapi_sqlalchemy_monitor — مكتبة fastapi_sqlalchemy_monitor للغة APL للغة APL",
+  "description": "مكتبة fastapi_sqlalchemy_monitor للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_sqlalchemy_monitor.",
+  "entry": "fastapi_sqlalchemy_monitor_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastapi-sqlalchemy-monitor"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastapi_sqlalchemy_monitor"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_sqlalchemy_monitor"
+}
