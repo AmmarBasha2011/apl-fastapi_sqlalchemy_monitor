@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة fastapi_sqlalchemy_monitor للغة APL
 
 مكتبة fastapi_sqlalchemy_monitor للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fastapi_sqlalchemy_monitor`.
